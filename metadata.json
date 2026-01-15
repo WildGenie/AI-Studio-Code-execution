@@ -1,0 +1,5 @@
+{
+  "name": "AI Studio Code execution",
+  "description": "Let Gemini execute Python code in a sandbox",
+  "requestFramePermissions": []
+}
